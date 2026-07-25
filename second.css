@@ -1,0 +1,226 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+   
+    
+  
+    color:black;
+    font-family:  sans-serif;
+    font-size: 20px;
+    background-image: url(daria-yakovleva-christmas-background-1911637_1920.jpg);
+    background-repeat: no-repeat;
+    
+    background-attachment: fixed;
+    
+    text-shadow: 5px;
+   
+     background-size: cover;
+      background-position: center;
+     z-index: -200;
+    
+    color:white;
+}
+header{
+    
+    min-height: 100vh;
+    
+    
+
+    background-image: url(PXL1.jpg ) ;
+    background-size: 30px;
+    background-repeat: no-repeat;
+    
+}
+
+nav{
+    display: flex;
+    
+    width: 550px;
+    padding: 10px;
+    height: 50px;
+   gap: 30px;
+    background-color:violet;
+    
+    
+    
+    
+}
+
+.menu{
+    display: flex;
+    justify-content: space-between;
+    margin: 5px;
+    
+}
+
+a{
+    text-decoration: none;
+    color: rgb(79, 42, 165);
+    font-size: 25px;
+    position: relative;
+    color:white;
+    font-family:sans-serif;
+
+}
+a:hover{
+    color: red;
+}
+
+h1{
+    
+    
+    
+    margin: 50px;
+    padding: 50px;
+    font-size: 70px;
+    color: white;
+    height: 40px;
+    text-align: center;
+     text-shadow: 0 0 6px black, 0 0 6px black, 0 0 6px black;
+    
+}
+
+#logo{
+    
+    width: 200px;
+    height: 200px;
+    border-radius: 12px;
+}
+
+#apropos{
+    min-height: 70vh;
+    background-image: url(sarah-b-qx18S1GOhvE-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+    text-shadow: 0 0 6px black, 0 0 6px black, 0 0 6px black;
+    color:aliceblue;
+    
+    margin: 15px;
+   
+}
+
+#titre{
+    margin:30px;
+    font-size: 60px;
+
+}
+
+#mixe{
+    padding: 40px 20px;
+    box-sizing: border-box;
+    width: 100%;
+    font-size: 25px;
+}
+#projet{
+    background-color:orangered;
+    background-attachment: fixed;
+    border: 5px blue solid;
+    border-radius: 15px;
+    margin: 80px;
+    padding: 20px;
+}
+
+#competence{
+    min-height: 95vh;
+     padding: 40px;
+    box-sizing: border-box;
+    
+    font-size: 25px;
+    background-image: url(igor-miske-JVSgcV8_vb4-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+     text-shadow: 0 0 6px black, 0 0 6px black, 0 0 6px black;
+    margin: 15px;
+}
+
+#comp{
+    margin: 40px;
+    font-size: 60px;
+}
+li{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: columns;
+    gap: 80px;
+    font-size: 50px;
+
+}
+
+#par{
+    margin: 30px;
+    font-size: 30px;
+}
+
+#projets{
+    min-height: 75vh;
+     background-image: url(andy-holmes-webyw4NsFPg-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+     text-shadow: 0 0 6px black, 0 0 6px black, 0 0 6px black;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 15px;
+    padding: 15px;
+
+    
+
+}
+#pro{
+    font-size: 60px;
+}
+
+#app{
+    font-size: 25px;
+}
+#port{
+    font-size: 25px;
+}
+#trs{
+    background-color: blueviolet;
+    border: 3px solid brown;
+    border-radius: 10px;
+    width: 300px;
+    padding: 15px;
+    margin: 30px;
+}
+
+#contact{
+    margin: 15px;
+    padding: 15px;
+     background-image: url(eric.jpg);
+    background-size: cover;
+    background-position: center;
+     text-shadow: 0 0 6px black, 0 0 6px black, 0 0 6px black;
+    min-height: 70vh;
+    
+}
+
+.con{
+    margin: 15px;
+    font-size: 60px;
+
+}
+.form{
+    font-size: 30px;
+    display: flex;
+    flex-direction: column;
+    width: 800px;
+    
+    margin: 0 auto;
+
+}
+.env{
+    font-size: 25px;
+    padding: 10px;
+    background-color: blueviolet;
+    border-radius: 15px;
+    width: 500px;
+    margin: 0 auto;
+}
